@@ -1,0 +1,8 @@
+{
+  "name": "LoliPortal-Static",
+  "original_name": "loli-website",
+  "type": "static-site",
+  "stack": "HTML5, CSS3, Static Assets",
+  "year": "2021",
+  "description": "Статический веб-портал с современным дизайном"
+}
